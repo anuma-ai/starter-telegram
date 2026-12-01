@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: Mint a token for this repo
         id: bot-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
         with:
           app-id: ${{ vars.ANUMA_CI_BOT_APP_ID }}
           private-key: ${{ secrets.ANUMA_CI_BOT_PRIVATE_KEY }}
